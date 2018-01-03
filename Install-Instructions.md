@@ -21,7 +21,8 @@ https://github.com/cxandy/espaper-weatherstation/
 ## Initial Configuration ##
 
 `4.`   Open the Arduino IDE and open espaper-weatherstation.ino    
-`4.1` edit setting. h file     
+`4.1` edit setting. h file 
+    
       if module is AZSMZ EPaper 2.9":
              //#define AZSMZ_EPAPER_MINI 21
       
