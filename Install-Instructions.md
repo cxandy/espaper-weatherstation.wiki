@@ -22,15 +22,11 @@ https://github.com/cxandy/espaper-weatherstation/
 
 `4.`   Open the Arduino IDE and open espaper-weatherstation.ino    
 `4.1` edit setting. h file     
-
-Make sure Wifi settings:    
-String WIFI_SSID "your ssid"    
-String WIFI_PASS "your pass"    
-
-Make sure wundergrround settings:    
-String WUNDERGRROUND_API_KEY = "your api";    
-String WUNDERGROUND_COUNTRY = "your country";    
-String WUNDERGROUND_CITY = "your city";    
+      if module is AZSMZ EPaper 2.9":
+             //#define AZSMZ_EPAPER_MINI 21
+      
+      if module is AZSMZ EPaper 2.9" Mini:    
+             #define AZSMZ_EPAPER_MINI 21  
 
 ## Upload the code ##
 `5.` Configure your Board:    
